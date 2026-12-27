@@ -38,7 +38,7 @@ BOARD_CENTER_Y = SCREEN_HEIGHT // 2 + 20
 
 # VLM API 配置
 VLM_API_URL = "https://ark.cn-beijing.volces.com/api/v3/responses"
-VLM_API_KEY = os.environ.get("VLM_API_KEY", "2827cdd3-6bdd-4da9-8f3c-ef3fabf3d9c3")
+VLM_API_KEY = os.environ.get("VLM_API_KEY", "")
 VLM_MODEL = "ep-20260522142810-lzpk2"
 VLM_MAX_TOKENS = 500
 VLM_TEMPERATURE = 0.7
